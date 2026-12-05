@@ -2,6 +2,12 @@
 
 LinguoAI is a cutting-edge AI-powered language learning platform designed to help users master new languages efficiently and enjoyably. Leveraging advanced machine learning techniques and interactive exercises, LinguoAI provides personalized learning experiences, real-time feedback, and engaging practice tools for learners of all levels.
 
+## Team
+
+- [Namrata Mali](https://github.com/namumali)
+- [Likhitha Lakshmi Gudivada](https://github.com/lilly-1234)
+- Sumit K C
+
 ## Features
 
 - **Personalized Learning Paths:** Adaptive lessons tailored to your proficiency and goals.
