@@ -86,24 +86,45 @@ Contributions are welcome! Please open issues and submit pull requests for impro
 5. Open a pull request
 
 ## Screenshots
-Home Page 
-<img width="1462" alt="image" src="https://github.com/user-attachments/assets/3730a286-68e2-471e-a787-e0724b99d374" />
- 
-Language Selection 
-<img width="1462" alt="image" src="https://github.com/user-attachments/assets/e20c0d8a-b603-494a-8a0e-ce573b6a08be" />
- 
-Alphabet learning 
-<img width="1462" alt="image" src="https://github.com/user-attachments/assets/febb381f-50b8-4898-b527-23decc638e10" />
- 
-Words Learning 
-<img width="1462" alt="image" src="https://github.com/user-attachments/assets/ecefac50-1141-4e0a-a63b-64eabe4a10d5" />
- 
-Speak Tab 
-<img width="1462" alt="image" src="https://github.com/user-attachments/assets/e1ddce66-4b8c-4f3c-838f-757d4a8bd0f7" />
 
-Progress Tab
-<img width="1462" alt="image" src="https://github.com/user-attachments/assets/423bad1b-03b4-4fbb-b754-14dc2311b761" />
+### Login
 
+![LinguoAI login screen with email and password fields](docs/screenshots/01-login.png)
 
+*Sign in to continue learning with LinguoAI.*
 
+### Native Language Selection
 
+![LinguoAI screen for selecting a native language](docs/screenshots/02-native-language.png)
+
+*Choose the language you already speak fluently.*
+
+### Alphabet Learning
+
+![LinguoAI alphabet card showing the Hindi character for A with a listen option](docs/screenshots/03-alphabet.png)
+
+*Learn alphabet characters with pronunciation support.*
+
+### Practice Words
+
+![LinguoAI word practice card for the Hindi greeting namaste with pronunciation](docs/screenshots/04-practice-words.png)
+
+*Practice vocabulary with translations and pronunciation guidance.*
+
+### Speaking Prompt
+
+![LinguoAI speaking practice prompt in Hindi with English translation](docs/screenshots/05-speaking-prompt.png)
+
+*Respond to speaking prompts in the language you are learning.*
+
+### Speaking Feedback
+
+![LinguoAI speaking practice conversation with pronunciation feedback](docs/screenshots/06-speaking-feedback.png)
+
+*Review your spoken responses and pronunciation feedback.*
+
+### Explore and Progress
+
+![LinguoAI Explore screen showing progress, lessons, words, day streak, and upcoming schedule](docs/screenshots/07-explore-progress.png)
+
+*Track progress and see upcoming practice sessions.*
